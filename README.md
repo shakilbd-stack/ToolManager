@@ -1,4 +1,4 @@
-# Win32 Tool Manager
+# Windows Tool Manager
 
 ![Tool Manager Cover](cover.png)
 
