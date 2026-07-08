@@ -1,0 +1,7 @@
+#include "resource.h"
+
+// Modern Visual Styles & DPI awareness manifest
+1 24 "manifest.xml"
+
+// Application Icon
+IDI_APP_ICON ICON "app.ico"
