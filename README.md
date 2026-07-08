@@ -51,7 +51,7 @@ The application is compiled using the Microsoft Visual C++ (MSVC) toolset.
 1.  Open the **Developer Command Prompt for VS** (64-bit or 32-bit).
 2.  Navigate to the `Cprogram_toolManager` directory:
     ```cmd
-    cd "G:\dyad-apps\Tool Manager\Cprogram_toolManager"
+    cd "ToolManager"
     ```
 3.  Run the compile script:
     ```cmd
